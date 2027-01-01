@@ -5,7 +5,7 @@ go 1.26.9
 require (
 	github.com/hashicorp/consul/api v1.35.0
 	github.com/launchdarkly/go-sdk-common/v3 v3.6.0
-	github.com/launchdarkly/go-server-sdk/v7 v7.23.1
+	github.com/launchdarkly/go-server-sdk/v7 v7.23.4
 	github.com/stretchr/testify v1.12.1
 )
 
@@ -14,7 +14,6 @@ require (
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/google/uuid v1.1.2 // indirect
-	github.com/gregjones/httpcache v0.0.0-20171119193500-2bcd89a1743f // indirect
 	github.com/hashicorp/errwrap v1.1.0 // indirect
 	github.com/hashicorp/go-cleanhttp v0.5.2 // indirect
 	github.com/hashicorp/go-hclog v1.6.3 // indirect
@@ -26,9 +25,9 @@ require (
 	github.com/hashicorp/serf v0.10.4 // indirect
 	github.com/josharian/intern v1.0.0 // indirect
 	github.com/launchdarkly/ccache v1.1.0 // indirect
-	github.com/launchdarkly/eventsource v1.14.2 // indirect
+	github.com/launchdarkly/eventsource v1.14.3 // indirect
 	github.com/launchdarkly/go-jsonstream/v3 v3.1.2 // indirect
-	github.com/launchdarkly/go-sdk-events/v3 v3.9.0 // indirect
+	github.com/launchdarkly/go-sdk-events/v3 v3.10.0 // indirect
 	github.com/launchdarkly/go-semver v1.0.3 // indirect
 	github.com/launchdarkly/go-server-sdk-evaluation/v3 v3.2.2 // indirect
 	github.com/launchdarkly/go-test-helpers/v3 v3.1.0 // indirect
